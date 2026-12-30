@@ -1,2 +1,1 @@
-# ecommerce-retail-analysis-
-nd-to-end data analysis pipeline: data cleaning and SQL analytics connected to an interactive Microsoft Power BI dashboard.
+This repository contains a data analysis workflow focused on turning raw, multi-table datasets into verified SQL outputs and decision-ready visuals in Power BI. Raw files are standardized and deduplicated before modeling, queried with SQL (joins, window functions, and CTEs) to compute core metrics, and surfaced through a local MySQL-backed Power BI report with drill-throughs and filters.
